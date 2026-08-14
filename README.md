@@ -1,3 +1,5 @@
+
+
 # mapdns [![CI](https://github.com/bahlo/mapdns/actions/workflows/ci.yml/badge.svg)](https://github.com/bahlo/mapdns/actions/workflows/ci.yml)
 
 A smol DNS server (around 100 loc) that's configured with a static JSON file. Useful for split-dns.
@@ -12,6 +14,7 @@ go install github.com/bahlo/mapdns@v0.2.0
 ### Docker
 ```shell
 docker pull ghcr.io/bahlo/mapdns:0.2.0
+docker run -d -p 53:53/udp -v ./mapdns.json:/mapdns.json ghcr.io/bahlo/mapdns:0.2.0
 ```
 
 ## Example
